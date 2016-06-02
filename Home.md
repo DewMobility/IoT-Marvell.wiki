@@ -10,7 +10,7 @@
 8. To test the sensors demo follow the link [Sensor Interfacing with MW302](Sensor Interfacing with mw302).
 
 ### Using VMware
-1. For provisioning and configuring the marvell IoT starter kit browser of the home OS must be used. i.e., if You are running VMware on an Windows machine then browser of Windows machine must be used for provisioning of the IoT starter board.
+1. For provisioning and configuring the marvell IoT starter kit, browser of the home OS must be used. i.e., if You are running VMware on an Windows machine then browser of Windows machine must be used for provisioning of the IoT starter board.
 
 2. Clone the latest version of AWS SDK to work with.
 

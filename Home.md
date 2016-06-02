@@ -39,3 +39,6 @@
 3. After building application it must be loaded on to the IoT starter board using the command 
 _./wmsdk/tools/OpenOCD/flash.py --mcufw ./bin/mw302_rd/filename.bin_
 and press reset button on the starter kit.
+
+
+For any troubleshoot errors follow the steps in [Troubleshoot](Troubleshoot)

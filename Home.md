@@ -9,8 +9,6 @@
 7. Now follow the link https://github.com/marvell-iot/aws_starter_sdk/wiki/Getting%20Started%20Guide to start with simple board LED control demo.
 8. To test the sensors demo follow the link [Sensor Interfacing with MW302](Sensor Interfacing with mw302).
 
-
-## Marvell AWS IoT Starter kit Troubleshoot
 ### Using VMware
 1. For provisioning and configuring the marvell IoT starter kit browser of the home OS must be used. i.e., if You are running VMware on an Windows machine then browser of Windows machine must be used for provisioning of the IoT starter board.
 

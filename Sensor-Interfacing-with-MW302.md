@@ -80,12 +80,12 @@ With this your hardware is ready to use, the next step is to prepare a developme
 ### Preparing the Marvell AWS-IoT-Kit Source code with sensor support
 git pull it directly from github using below command:
 
-                 git clone https://github.com/prafullawadaskar/aws_starter_sdk.git
+                 git clone https://github.com/DewMobility/IoT-Marvell.git
 
 ### Building Firmware binaries with Grove sensor support
 1. Once you git gull the source, switch to the folder
 
-                 cd aws_starter_sdk
+                 cd IoT-Marvell
 
 1. Clean the project
 

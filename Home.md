@@ -41,4 +41,4 @@ _./wmsdk/tools/OpenOCD/flash.py --mcufw ./bin/mw302_rd/filename.bin_
 and press reset button on the starter kit.
 
 
-For any troubleshoot errors follow the steps in [Troubleshoot](Troubleshoot)
+For any troubleshoot errors follow the steps in [Troubleshoot](Troubleshoot).

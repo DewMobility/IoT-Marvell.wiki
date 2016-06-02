@@ -2,7 +2,7 @@
 
 1. As per our observations we found that MAC OS and Linux platform are suitable for developing IoT applications over Windows platform.
 2. First step to start development and testing with IoT starter kit is to setup development host. Follow the link for [Development Host Setup](https://github.com/DewMobility/IoT-Marvell/wiki/Development-Host-Setup#development-hosts).
-3. Download or clone aws_starter_sdk by git command: git clone https://github.com/prafullawadaskar/aws_starter_sdk.git
+3. Download or clone aws_starter_sdk by git command: git clone https://github.com/DewMobility/IoT-Marvell
 4. Connect marvel kit to USB port of your system and you can see two green LED's glowing and an yellow LED blinking slowly.
 5. Setup serial console.
 6. Create AWS account and go to AWS IoT in management console after successfu signin to AWS.

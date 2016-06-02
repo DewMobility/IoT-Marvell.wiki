@@ -7,7 +7,7 @@
 5. Setup serial console.
 6. Create AWS account and go to AWS IoT in management console after successfu signin to AWS.
 7. Now follow the link https://github.com/marvell-iot/aws_starter_sdk/wiki/Getting%20Started%20Guide to start with simple board LED control demo.
-8. To test the sensors demo follow the link .
+8. To test the sensors demo follow the link Sensor Interfacing with mw302.
 
 
 ## Marvell AWS IoT Starter kit Troubleshoot

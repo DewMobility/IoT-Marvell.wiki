@@ -2,9 +2,9 @@ The first step for developing your applications with the SDK is to cross-compile
 
 ## Development Hosts
 Windows, Linux and Mac are supported as development hosts. This is the host that will be used to build the firmware and then load/execute the generated firmware on the development board. The following pages capture the setup instructions that install the various packages on the development host. 
-* [Development Host Setup Linux ] (Linux Development Host Setup)
-* [Development Host Setup Mac] (Mac Development Host Setup)
-* [Development Host Setup Windows] (Windows Development Host Setup)
+* [Development Host Setup Linux] (Development Host Setup Linux)
+* [Development Host Setup Mac] (Development Host Setup Mac)
+* [Development Host Setup Windows] (Development Host Setup Windows)
 
 ## Cross-compiler Toolchain
 Apart from installing development host specific drivers and packages as mentioned above, an ARM cross-compiler toolchain should be installed on the development host. The SDK supports the GCC Compiler Toolchain. The toolchain for GNU ARM is available from: https://launchpad.net/gcc-arm-embedded

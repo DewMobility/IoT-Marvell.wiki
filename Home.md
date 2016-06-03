@@ -18,7 +18,7 @@
     | G – Software Flow Control : No
 ```
     then exit.
-6. Create AWS account and go to AWS IoT in management console after successfu signin to AWS.
+6. Create AWS account and go to AWS IoT in management console after successful signin to AWS.
 7. Now follow the link https://github.com/marvell-iot/aws_starter_sdk/wiki/Getting%20Started%20Guide to start with simple board LED control demo.
 8. To test the sensors demo follow the link [Sensor Interfacing with MW302](Sensor Interfacing with mw302).
 

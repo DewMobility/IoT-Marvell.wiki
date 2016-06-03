@@ -5,8 +5,8 @@
 3. Download or clone aws_starter_sdk by git command: git clone https://github.com/DewMobility/IoT-Marvell
 4. Connect marvel kit to USB port of your system and you can see two green LED's glowing and an yellow LED blinking slowly.
 5. Setup serial console.
-   * To see USB connections use the command: sudo dmesg | grep ttyUSB
-   * To configure minicom use the command: sudo minicom -s
+   * To see USB connections use the command: _sudo dmesg | grep ttyUSB_
+   * To configure minicom use the command: _sudo minicom -s_
 6. Create AWS account and go to AWS IoT in management console after successfu signin to AWS.
 7. Now follow the link https://github.com/marvell-iot/aws_starter_sdk/wiki/Getting%20Started%20Guide to start with simple board LED control demo.
 8. To test the sensors demo follow the link [Sensor Interfacing with MW302](Sensor Interfacing with mw302).

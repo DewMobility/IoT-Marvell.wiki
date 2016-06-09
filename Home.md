@@ -63,5 +63,10 @@
 _./wmsdk/tools/OpenOCD/flash.py --mcufw ./bin/mw302_rd/filename.bin_
 and press reset button on the starter kit.
 
-
+    ```
+    Note:
+      * _make clean_: Erases all binary files generated previously and stored in library.
+      * _make_: Builds all apps in directory and generates binary files which will be stored in lib.
+      * _make APP=app_name_: Builds a specific App (Ex. Make SEN_LIGHT=y).
+```
 For any troubleshoot errors follow the steps in [Troubleshoot](Troubleshoot).

@@ -65,8 +65,25 @@ and press reset button on the starter kit.
 
     ```
     Note:
-      * _make clean_: Erases all binary files generated previously and stored in library.
-      * _make_: Builds all apps in directory and generates binary files which will be stored in lib.
-      * _make APP=app_name_: Builds a specific App (Ex. Make SEN_LIGHT=y).
+      * make clean: Erases all binary files generated previously and stored in library.
+      * make: Builds all apps in directory and generates binary files which 
+        will be stored in lib.
+      * make APP=app_name: Builds a specific App (Ex. Make SEN_LIGHT=y).
 ```
+
+While executing make command if any error occurs indicating missing package arm-none-eabi then follow below steps to solve the error.
+
+Step1: Inside Ubuntu, open a terminal and input
+       "sudo add-apt-repository ppa:team-gcc-arm-embedded/ppa"
+
+Step2: Continue to input
+       "sudo apt-get update"
+
+Step3: Continue to input to install toolchain
+       "sudo apt-get install gcc-arm-embedded"
+
+To remove installed toolchain, just input "sudo apt-get remove gnu-arm-embedded".
+To update the toolchain, just repeat above step2 and step3.
+
+
 For any troubleshoot errors follow the steps in [Troubleshoot](Troubleshoot).

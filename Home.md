@@ -66,8 +66,10 @@ and press reset button on the starter kit.
     ```
     Note:
       * make clean: Erases all binary files generated previously and stored in library.
+
       * make: Builds all apps in directory and generates binary files which 
         will be stored in lib.
+
       * make APP=app_name: Builds a specific App (Ex. Make SEN_LIGHT=y).
 ```
 

@@ -8,7 +8,7 @@
    * To see USB connections use the command: _sudo dmesg | grep ttyUSB_
    * To configure minicom use the command: _sudo minicom -s_
    * Perform the following settings:
-```
+
     | A -    Serial Device      : /dev/ttyUSB1
     | B – Lockfile Location     : /var/lock
     | C -   Callin Program      :
@@ -16,7 +16,7 @@
     | E -    Bps/Par/Bits       : 115200 8N1
     | F – Hardware Flow Control : No
     | G – Software Flow Control : No
-```
+
     then exit.
 6. Create AWS account and go to AWS IoT in management console after successful signin to AWS.
 7. Now follow the link https://github.com/marvell-iot/aws_starter_sdk/wiki/Getting%20Started%20Guide to start with simple board LED control demo.

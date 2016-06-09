@@ -50,11 +50,11 @@
 1. Flashing blob file on to the board erases all previous programs running on the board and also the configuration details therefore after flashing the blob file press reset button of the kit and provisioning has to be done again to start.
 
    ```
-    |Note: 
-    |* Download blob file and place it in wmsdk/tools/OpenOCD folder.
-    |* If ./wmsdk/tools/OpenOCD/flash.py -f aws_starter_sdk-2015_12_08.blob 
-    |command gives error then try 
-    |sudo ./wmsdk/tools/OpenOCD/flash.py -f aws_starter_sdk-2015_12_08.blob
+    Note: 
+      * Download blob file and place it in wmsdk/tools/OpenOCD folder.
+      * If ./wmsdk/tools/OpenOCD/flash.py -f aws_starter_sdk-2015_12_08.blob 
+        command gives error then try 
+        sudo ./wmsdk/tools/OpenOCD/flash.py -f aws_starter_sdk-2015_12_08.blob
 ```
 
 2. To build an application _make_ command is used with the filename of the application.

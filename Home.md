@@ -9,13 +9,15 @@
    * To configure minicom use the command: _sudo minicom -s_
    * Perform the following settings:
 
-      A -    Serial Device      : /dev/ttyUSB1
-      B – Lockfile Location     : /var/lock
-      C -   Callin Program      : 
-      D -  Callout Program      :  
-      E -    Bps/Par/Bits       : 115200 8N1 
-      F – Hardware Flow Control : No
-      G – Software Flow Control : No
+      ```
+    | A -    Serial Device      : /dev/ttyUSB1
+    | B – Lockfile Location     : /var/lock
+    | C -   Callin Program      :
+    | D -  Callout Program      :
+    | E -    Bps/Par/Bits       : 115200 8N1
+    | F – Hardware Flow Control : No
+    | G – Software Flow Control : No
+```
 
     then exit.
 6. Create AWS account and go to AWS IoT in management console after successful signin to AWS.

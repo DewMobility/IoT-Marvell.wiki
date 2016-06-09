@@ -52,8 +52,8 @@
    ```
     Note: 
       * Download blob file and place it in wmsdk/tools/OpenOCD folder.
-      * If ./wmsdk/tools/OpenOCD/flash.py -f aws_starter_sdk-2015_12_08.blob 
-        command gives error then try 
+      * If the command ./wmsdk/tools/OpenOCD/flash.py -f aws_starter_sdk-2015_12_08.blob 
+        gives error then try 
         sudo ./wmsdk/tools/OpenOCD/flash.py -f aws_starter_sdk-2015_12_08.blob
 ```
 
